@@ -91,14 +91,6 @@ const Projects = () => {
       tags: ['React', 'Vite', 'Monaco Editor', 'Supabase', 'Express', 'html2pdf.js']
     },
     {
-      title: 'TeamChallenge Coding Arena',
-      category: 'Event Platforms',
-      description: 'Team-based coding challenge platform featuring collaborative problem solving with Monaco Editor, Firebase, and Framer Motion animations.',
-      github: 'https://github.com/hariprasath-204/TeamChallenge',
-      live: 'https://team-challenge-bice.vercel.app',
-      tags: ['Next.js', 'TypeScript', 'Monaco Editor', 'Firebase', 'Tailwind CSS']
-    },
-    {
       title: 'College Codathon Event Platform',
       category: 'Event Platforms',
       description: 'Comprehensive web application designed to manage participants, code submissions, PDF certificates, and live leaderboards for a college Codathon event.',
@@ -113,14 +105,6 @@ const Projects = () => {
       github: 'https://github.com/hariprasath-204/DEBBUGING',
       live: 'https://debbuging.vercel.app',
       tags: ['React', 'Monaco Editor', 'Express', 'Firebase', 'html2pdf.js', 'Vercel']
-    },
-    {
-      title: 'College Quiz Event Platform',
-      category: 'Event Platforms',
-      description: 'Interactive real-time quiz application built for college events, featuring live scoring, Framer Motion transitions, and real-time leaderboards.',
-      github: 'https://github.com/hariprasath-204/quiz-app',
-      live: 'https://quiz-app-two-theta-61.vercel.app',
-      tags: ['React', 'Tailwind CSS', 'Firebase', 'Framer Motion', 'Vercel']
     },
     {
       title: 'Qmaze PPT Event Platform',
@@ -174,21 +158,6 @@ const Projects = () => {
       github: 'https://github.com/hariprasath-204/MATHSQUIZ',
       live: 'https://mathsquiz-sigma.vercel.app',
       tags: ['Next.js', 'TypeScript', 'Firebase', 'Framer Motion', 'Tailwind CSS']
-    },
-    {
-      title: 'Interactive UI Showcase',
-      category: 'Full Stack & Web',
-      description: 'Modern frontend web application built with React, Vite, Framer Motion, and Lucide icons.',
-      github: 'https://github.com/hariprasath-204/jhj',
-      live: 'https://jhj-puce.vercel.app',
-      tags: ['React', 'Vite', 'Framer Motion', 'CSS']
-    },
-    {
-      title: 'Classic Portfolio (HTML/CSS/JS)',
-      category: 'Full Stack & Web',
-      description: 'My initial personal developer portfolio crafted with semantic HTML, CSS, and vanilla JavaScript.',
-      github: 'https://github.com/hariprasath-204/portfolio',
-      tags: ['HTML', 'CSS', 'JavaScript']
     },
     {
       title: 'Musical Instruments Platform',
