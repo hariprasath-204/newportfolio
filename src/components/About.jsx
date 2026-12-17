@@ -22,6 +22,12 @@ const About = () => {
             </h3>
             
             <div style={{ marginBottom: '1rem', paddingBottom: '1rem', borderBottom: '1px solid var(--glass-border)' }}>
+              <p style={{ fontWeight: 'bold', fontSize: '1.1rem', color: 'var(--text-primary)' }}>M.C.A. Degree (Pursuing)</p>
+              <p style={{ color: 'var(--accent-secondary)', fontSize: '0.9rem', marginBottom: '0.2rem' }}>1st Semester: 87.33%</p>
+              <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>Ayya Nadar Janaki Ammal College • Present</p>
+            </div>
+
+            <div style={{ marginBottom: '1rem', paddingBottom: '1rem', borderBottom: '1px solid var(--glass-border)' }}>
               <p style={{ fontWeight: 'bold', fontSize: '1.1rem', color: 'var(--text-primary)' }}>B.C.A. Degree</p>
               <p style={{ color: 'var(--accent-secondary)', fontSize: '0.9rem', marginBottom: '0.2rem' }}>CGPA 7.90</p>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>Ayya Nadar Janaki Ammal College • Nov 2025</p>

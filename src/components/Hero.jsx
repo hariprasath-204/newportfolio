@@ -8,11 +8,11 @@ const Hero = () => {
       <div className="hero-content">
         <div className="hero-text animate-fade-in" style={{ animationDelay: '0.1s' }}>
           <h1 className="main-title" style={{ marginBottom: '1rem', lineHeight: '1.2', fontWeight: '800' }}>
-            Full Stack Software Engineer <br />
+            Full Stack Software Developer <br />
             <span className="text-gradient">& App Developer</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', marginBottom: '2.5rem', maxWidth: '500px', lineHeight: '1.6' }}>
-            I am a BCA graduate specializing in building scalable, high-performance web and mobile applications. With expertise in the MEAN stack, React, and Android development, I turn complex ideas into elegant technical solutions.
+            I am a BCA graduate and current MCA student specializing in building scalable, high-performance web and mobile applications. With expertise in the MEAN stack, React, and Android development, I turn complex ideas into elegant technical solutions.
           </p>
           <div style={{ display: 'flex', gap: '1rem' }}>
             <a href="#projects" style={{ textDecoration: 'none' }}>
